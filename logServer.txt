@@ -1,0 +1,30 @@
+Name=Whis zoneId=3 mapName=Hành tinh Bill 2: 13h05 03/02/2026
+Name=Beerus zoneId=3 mapName=Hành tinh Bill 2: 13h05 03/02/2026
+Name=Tiểu đội trưởng zoneId=4 mapName=Núi khỉ đỏ: 13h06 03/02/2026
+Name=Số 1 zoneId=4 mapName=Núi khỉ đỏ: 13h06 03/02/2026
+Name=Số 2 zoneId=4 mapName=Núi khỉ đỏ: 13h06 03/02/2026
+Name=Số 3 zoneId=4 mapName=Núi khỉ đỏ: 13h06 03/02/2026
+Name=Số 4 zoneId=4 mapName=Núi khỉ đỏ: 13h06 03/02/2026
+Name=Fide Đại Ca 1 zoneId=10 mapName=Núi khỉ vàng: 13h06 03/02/2026
+Name=Android 19 zoneId=7 mapName=Cao nguyên: 13h06 03/02/2026
+Name=Dr.Kôrê zoneId=7 mapName=Cao nguyên: 13h06 03/02/2026
+Name=Android 15 zoneId=0 mapName=Sân sau siêu thị: 13h06 03/02/2026
+Name=Android 14 zoneId=0 mapName=Sân sau siêu thị: 13h06 03/02/2026
+Name=Pic zoneId=8 mapName=Ngọn núi phía bắc: 13h06 03/02/2026
+Name=Poc zoneId=8 mapName=Ngọn núi phía bắc: 13h06 03/02/2026
+Name=King Kong zoneId=8 mapName=Ngọn núi phía bắc: 13h07 03/02/2026
+Name=Xên bọ hung zoneId=4 mapName=Thị trấn Ginder: 13h07 03/02/2026
+Name=Xên hoàn thiện zoneId=19 mapName=Võ đài Xên bọ hung: 13h07 03/02/2026
+Name=Black Goku zoneId=12 mapName=Thành phố phía nam: 13h07 03/02/2026
+Name=Cooler zoneId=5 mapName=Hang băng: 13h07 03/02/2026
+Name=Bojack zoneId=2 mapName=Đông Karin: 13h07 03/02/2026
+Name=Bido zoneId=2 mapName=Đông Karin: 13h07 03/02/2026
+Name=Zangya zoneId=2 mapName=Đông Karin: 13h07 03/02/2026
+Name=Kogu zoneId=2 mapName=Đông Karin: 13h07 03/02/2026
+Name=Bujin zoneId=2 mapName=Đông Karin: 13h08 03/02/2026
+Name=Tiểu đội trưởng zoneId=10 mapName=Núi hoa vàng: 13h08 03/02/2026
+Name=Số 1 zoneId=10 mapName=Núi hoa vàng: 13h08 03/02/2026
+Name=Số 2 zoneId=10 mapName=Núi hoa vàng: 13h08 03/02/2026
+Name=Số 3 zoneId=10 mapName=Núi hoa vàng: 13h08 03/02/2026
+Name=Số 4 zoneId=10 mapName=Núi hoa vàng: 13h08 03/02/2026
+Name=Chilld zoneId=19 mapName=Làng Plant nguyên thủy: 13h08 03/02/2026
